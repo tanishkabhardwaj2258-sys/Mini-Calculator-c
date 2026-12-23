@@ -17,60 +17,60 @@ int main()
     {
     case 1:
     {
-        printf("enter your first number: ", num1);
+        printf("Enter your first number: ", num1);
         scanf("%d", &num1);
-        printf("enter your second number: ", num2);
+        printf("Enter your second number: ", num2);
         scanf("%d", &num2);
         add = num1 + num2;
-        printf("sum for number is: %d", add);
+        printf("Sum for number is: %d", add);
         break;
     }
     case 2:
     {
-        printf("enter your first number: ", num1);
+        printf("Enter your first number: ", num1);
         scanf("%d", &num1);
-        printf("enter your second number: ", num2);
+        printf("Enter your second number: ", num2);
         scanf("%d", &num2);
         sub = num1 - num2;
-        printf("difference for number is: %d", sub);
+        printf("Difference for number is: %d", sub);
         break;
     }
     case 3:
     {
-        printf("enter your first number: ", num1);
+        printf("Enter your first number: ", num1);
         scanf("%d", &num1);
-        printf("enter your second number: ", num2);
+        printf("Enter your second number: ", num2);
         scanf("%d", &num2);
         mul = num1 * num2;
-        printf("multiplication for number is: %d", mul);
+        printf("Multiplication for number is: %d", mul);
         break;
     }
     case 4:
     {
-        printf("enter your first number: ", num1);
+        printf("Enter your first number: ", num1);
         scanf("%d", &num1);
-        printf("enter your second number: ", num2);
+        printf("Enter your second number: ", num2);
         scanf("%d", &num2);
         rem = num1 % num2;
-        printf("remainder for number is: %d", rem);
+        printf("Remainder for number is: %d", rem);
         break;
     }
     case 5:
     {
-        printf("enter your first number: ", num1);
+        printf("Enter your first number: ", num1);
         scanf("%d", &num1);
-        printf("enter your second number: ", num2);
+        printf("Enter your second number: ", num2);
         scanf("%d", &num2);
         div = num1/num2;
-        printf("division for number is: %d",div);
+        printf("Division for number is: %d",div);
         break;
     }
     case 6:{
-        printf("thanku for using mini calculator.....\ndeveloped by :tanishkabhadrwaj");
+        printf("Thanku for using Mini Calculator.....\nDeveloped by :tanishkabhadrwaj");
             break;
     }
     default:{
-        printf("invalid input");
+        printf("Invalid Input");
         break;
 
     }
